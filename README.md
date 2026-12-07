@@ -35,6 +35,10 @@
 
 16-Bit Processor is a processor written in Verilog for a university course in 2019. It runs one instruction per clock cycle and has 16 general-purpose registers, a special function register, a unified 64 KB instruction and data memory, and an eight-opcode instruction set. A testbench loads a program from Mem.mem, runs it and checks the result.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/16-Bit-Processor/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/16-Bit-Processor" alt="Avatars of the people who contributed to 16-Bit Processor"></a>
+</p>
+
 ---
 
 ## Why 16-Bit Processor
